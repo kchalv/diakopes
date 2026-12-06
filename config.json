@@ -61,7 +61,7 @@
   "rss_min_relevance": 2,
   "email": {
     "_note": "Email για ΕΞΑΙΡΕΤΙΚΕΣ προσφορές. Διευθύνσεις, server και κωδικός ΔΕΝ μπαίνουν εδώ (το αποθετήριο είναι δημόσιο): online είναι στο GitHub Secret DIAKOPES_EMAIL, τοπικά στο secrets.json → email. Το πεδίο \"to\" δέχεται πολλές διευθύνσεις χωρισμένες με κόμμα.",
-    "enabled": true,
+    "enabled": false,
     "smtp_port": 587,
     "starttls": true,
     "max_family_budget_eur": 4000,
